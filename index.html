@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>คิดิโนตม - Full Interactive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Layers -->
+  <div class="layer layer1"></div>
+  <div class="layer layer2"></div>
+  <div class="layer layer3"></div>
+  <div class="layer layer4"></div>
+  <div class="layer layer5"></div>
+
+  <!-- Cursor -->
+  <div id="cursor-char">😺</div>
+
+  <!-- Header -->
+  <header>
+    <h1>คิดิโนตม</h1>
+    <nav>
+      <a href="https://starlit-pithivier-d9e833.netlify.app/" class="l">me!</a>
+      <a href="https://quiz.zep.us/en/play/kPlGKQ" class="l" target="_blank">Mini Game</a>
+      <a href="ai.mp3" class="l" target="_blank">Music</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Intro Section -->
+    <section class="intro">
+      <h2 class="typing"></h2>
+      <p class="floating-text">✨ สำรวจจักรวาลกับผม... ✨</p>
+    </section>
+
+    <!-- Music Player -->
+    <section class="music-player">
+      <h2>เพลงพื้นหลัง</h2>
+      <button id="play-btn" class="l">⏸ หยุดเพลง</button>
+      <audio id="bg-music" loop autoplay>
+        <source src="ai.mp3" type="audio/mp3">
+      </audio>
+    </section>
+
+    <!-- Card Section -->
+    <section class="card-section">
+      <div class="card l">
+        <img src="efe33fba-51cc-46be-90a5-c13e79614cc2.jpg" alt="Explore">
+        <a href="https://starlit-pithivier-d9e833.netlify.app/" class="l">me!</a>
+      </div>
+      <div class="card l">
+        <img src="efe33fba-51cc-46be-90a5-c13e79614cc2.jpg" alt="Mini Game">
+        <a href="https://quiz.zep.us/en/play/kPlGKQ" class="l" target="_blank">Mini Game</a>
+      </div>
+      <div class="card l">
+        <img src="efe33fba-51cc-46be-90a5-c13e79614cc2.jpg" alt="Community">
+        <p>ยังไม่มี</p>
+      </div>
+    </section>
+
+    <!-- Community Feed + Comment Form -->
+    <section class="community-feed">
+      <h2>Community Feed</h2>
+      <div id="posts-container">
+        <div class="post">
+          <p>💬 ผู้เล่น A: ชอบเว็บนี้มาก!</p>
+          <button class="like-btn">❤</button>
+        </div>
+        <div class="post">
+          <p>💬 ผู้เล่น B: เพลงเพราะสุด ๆ</p>
+          <button class="like-btn">❤</button>
+        </div>
+      </div>
+      <div class="comment-form">
+        <input type="text" id="comment-input" placeholder="พิมพ์ข้อความ..." />
+        <button id="send-comment">ส่ง</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
